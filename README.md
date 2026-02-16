@@ -1,54 +1,20 @@
-🧠 Assistente Virtual por Voz com IA Generativa
+# 🧠 Assistente Virtual por Voz com IA Generativa
 
-Este projeto implementa um Assistente Virtual por Voz utilizando Inteligência Artificial Generativa, integrando Reconhecimento de Fala, IA Conversacional e Síntese de Voz.
+Projeto completo de **Assistente Virtual por Voz** utilizando **Whisper (Speech-to-Text)**,
+**ChatGPT (IA Conversacional)** e **Text-to-Speech**.
 
-A solução permite que o usuário fale com o assistente, tenha sua fala convertida em texto, processada por um modelo de IA e receba a resposta em voz.
+## 🚀 Funcionalidades
+- 🎙️ Reconhecimento de fala (áudio → texto)
+- 🤖 Processamento inteligente com IA generativa
+- 🔊 Resposta falada automaticamente
+- 🌍 Suporte a múltiplos idiomas (Whisper)
 
-🚀 Tecnologias Utilizadas
+## 🛠️ Tecnologias
+- Python 3.8+
+- OpenAI API (Whisper + ChatGPT)
+- gTTS (Google Text-to-Speech)
 
-Python 3.8+
-
-Whisper (Speech-to-Text) — modelo da OpenAI
-
-ChatGPT — IA conversacional
-
-OpenAI API
-
-Google Text-to-Speech (gTTS)
-
-🎯 Objetivo do Projeto
-
-Criar um assistente virtual inteligente capaz de:
-
-🎙️ Receber perguntas por voz
-
-📝 Converter áudio em texto (Speech-to-Text)
-
-🤖 Processar a pergunta usando IA Generativa
-
-🔊 Retornar a resposta em áudio (Text-to-Speech)
-
-Este projeto pode ser utilizado como:
-
-Desafio de Projeto Final
-
-Projeto de Portfólio
-
-Base para Assistentes Virtuais
-
-Estudo prático de IA Generativa
-
-🧩 Arquitetura da Solução
-
-🎤 Usuário grava um áudio
-
-📝 Whisper transcreve o áudio
-
-🤖 ChatGPT processa a pergunta
-
-🔊 gTTS converte a resposta em voz
-
-📂 Estrutura do Projeto
+## 📂 Estrutura
 assistente-virtual-ia/
 ├── audio/
 │   └── pergunta.mp3
@@ -56,69 +22,32 @@ assistente-virtual-ia/
 ├── README.md
 └── .gitignore
 
-🛠️ Instalação
-1️⃣ Clonar o repositório
-git clone https://github.com/seu-usuario/assistente-virtual-ia.git
-cd assistente-virtual-ia
-
-2️⃣ (Opcional) Criar ambiente virtual
-python -m venv venv
-source venv/bin/activate   # Linux/macOS
-venv\\Scripts\\activate    # Windows
-
-3️⃣ Instalar dependências
+## 📦 Instalação
+```bash
 pip install openai gtts
+```
 
-🔑 Configuração da API Key
-
-É necessário configurar sua chave da OpenAI.
-
-Linux / macOS
+## 🔑 Configuração
+Linux/macOS:
+```bash
 export OPENAI_API_KEY="sua_chave_aqui"
+```
 
-Windows (PowerShell)
+Windows:
+```powershell
 setx OPENAI_API_KEY "sua_chave_aqui"
+```
 
-▶️ Como Executar
-
-Coloque um arquivo de áudio chamado pergunta.mp3 dentro da pasta audio/
-
-Execute o projeto:
-
+## ▶️ Execução
+Coloque um áudio chamado `pergunta.mp3` na pasta `audio/` e execute:
+```bash
 python main.py
+```
 
-📌 Resultado Esperado
+## 📌 Resultado
+- Texto transcrito no terminal
+- Resposta em texto
+- Arquivo `resposta.mp3` gerado automaticamente
 
-✅ Texto transcrito exibido no terminal
-
-✅ Resposta gerada pelo ChatGPT
-
-✅ Arquivo resposta.mp3 com a resposta falada
-
-📁 Arquivo .gitignore
-.env
-__pycache__/
-*.pyc
-audio/*.mp3
-
-🌟 Possíveis Evoluções
-
-🎙️ Conversação em tempo real via microfone
-
-🌍 Tradução automática de idiomas
-
-🌐 API REST com FastAPI
-
-🖥 Interface Web com Streamlit
-
-🧠 Memória de conversas
-
-🔊 Voz neural avançada
-
-📄 Licença
-
-Este projeto é livre para fins educacionais, acadêmicos e experimentais.
-
-👨‍💻 Autor
-
-Projeto desenvolvido como Desafio de Projeto Final para estudo e aplicação prática de IA Generativa.
+## 📄 Licença
+Uso livre para fins educacionais e experimentais.
